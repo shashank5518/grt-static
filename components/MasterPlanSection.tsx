@@ -222,7 +222,7 @@ export function MasterPlanSection() {
       id="new-gurgaon"
       eyebrow="Explore the Location"
       title="Discover New Gurgaon"
-      description="Explore residential developments and available properties across New Gurgaon's key sectors, from Sector 76 to Sector 95."
+      description="Explore key sectors across New Gurgaon, discover residential projects, and view available property details directly on the map."
       className="bg-slate-50"
     >
       <div className="flex flex-col items-center gap-4">
@@ -275,13 +275,13 @@ export function MasterPlanSection() {
 
         {/* Hint */}
         <p className="text-xs text-slate-400">
-          {scale > 1 ? "Drag to pan • scroll or pinch to zoom" : "Scroll or pinch to zoom in"}
+          {scale > 1 ? "Drag to explore • scroll or pinch to zoom" : "Select a sector or zoom in to explore"}
         </p>
 
         {/* Image Container */}
         <div
           ref={containerRef}
-          className="mx-auto w-[92%] max-w-[460px] overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm"
+          className="mx-auto w-full max-w-[680px] overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm"
           style={{ cursor: scale > 1 ? (isDragging ? "grabbing" : "grab") : "default" }}
           onMouseDown={handleMouseDown}
           onMouseMove={handleMouseMove}

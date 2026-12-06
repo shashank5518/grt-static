@@ -5,9 +5,9 @@ export function AboutSection() {
   return (
     <SectionWrapper
       id="about"
-      eyebrow="About company"
-      title="Local expertise. Premium service."
-      description="We combine market knowledge with a consultative approach—so you can make confident property decisions."
+      eyebrow="Why Growth Realtech"
+      title="Property decisions, backed by personal guidance."
+      description="From understanding your requirements to shortlisting properties and arranging site visits, we help make your property search simpler and more informed."
       className="bg-slate-50"
     >
       <div className="grid gap-10 lg:grid-cols-2 lg:items-center">

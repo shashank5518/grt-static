@@ -30,7 +30,7 @@ export function Hero() {
                 <span className="text-white/90">Gurgaon</span>
               </h1>
               <p className="mt-5 max-w-xl text-base leading-7 text-white/85 sm:text-lg">
-                Explore carefully selected homes and investment opportunities across Gurgaon's most sought-after locations, with expert guidance from site visit to possession.
+                Explore carefully selected residential properties and investment opportunities across Gurgaon, with personalised guidance from shortlisting to site visits.
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -45,33 +45,6 @@ export function Hero() {
                 <ViewPropertiesButton />
 
               </div>
-
-              <dl className="mt-10 grid max-w-xl grid-cols-2 gap-6 sm:grid-cols-3">
-                <div className="rounded-2xl border border-white/15 bg-white/5 p-4 backdrop-blur">
-                  <dt className="text-xs font-semibold tracking-wide text-white/70">
-                    Local
-                  </dt>
-                  <dd className="mt-1 text-sm font-semibold text-white">
-                    Market Knowledge
-                  </dd>
-                </div>
-                <div className="rounded-2xl border border-white/15 bg-white/5 p-4 backdrop-blur">
-                  <dt className="text-xs font-semibold tracking-wide text-white/70">
-                    Focus
-                  </dt>
-                  <dd className="mt-1 text-sm font-semibold text-white">
-                    End-to-End Assistance
-                  </dd>
-                </div>
-                <div className="rounded-2xl border border-white/15 bg-white/5 p-4 backdrop-blur">
-                  <dt className="text-xs font-semibold tracking-wide text-white/70">
-                    Curated
-                  </dt>
-                  <dd className="mt-1 text-sm font-semibold text-white">
-                    Property Options
-                  </dd>
-                </div>
-              </dl>
             </div>
             </div>
           </div>

@@ -561,7 +561,7 @@ export const properties: Property[] = [
     location: "Sector 85, Gurgaon",
     tag: "Ready to Move",
     tagColor: "bg-emerald-100 text-emerald-700",
-    startingPrice: "₹1.85 Cr Onwards",
+    startingPrice: "₹2.00 Cr Onwards",
     amenities: [
       "Centralized Air Filtration Units",
       "Dedicated Green Areas",
@@ -581,7 +581,7 @@ export const properties: Property[] = [
         options: [
           {
             size: "1426 sq ft",
-            price: "₹1.90 - 1.95 Cr",
+            price: "₹2.00 - 2.05 Cr",
             floorPlan : "/floorplans/godrej-air-1400.webp"
           },
         ]
@@ -591,7 +591,7 @@ export const properties: Property[] = [
         options: [
           {
             size: "1829 sq ft",
-            price: "₹2.50 - 2.60 Cr",
+            price: "₹2.65 - 2.70 Cr",
             floorPlan : "/floorplans/godrej-air-1830.webp"
           },
         ]
@@ -601,7 +601,7 @@ export const properties: Property[] = [
         options: [
           {
             size: "2129 sq ft",
-            price: "₹2.90 - 3.00 Cr",
+            price: "₹3.05 - 3.10 Cr",
             floorPlan : "/floorplans/godrej-air-2130.webp"
           },
         ]
@@ -611,7 +611,7 @@ export const properties: Property[] = [
         options: [
           {
             size: "2599 sq ft",
-            price: "₹3.55 - 3.65 Cr",
+            price: "₹3.80 - 3.85 Cr",
             floorPlan : "/floorplans/godrej-air-2600.webp"
           },
         ]
@@ -624,7 +624,7 @@ export const properties: Property[] = [
   },
   {
     label: "Total Units",
-    value: "600 Units",
+    value: "511 Units",
   },
   {
     label: "Land Bank",
