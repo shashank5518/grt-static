@@ -2018,7 +2018,7 @@ export const properties: Property[] = [
     location: "Sector 89, Gurgaon",
     tag: "Ready to Move",
     tagColor: "bg-green-100 text-green-700",
-    startingPrice: "₹1.3 Cr Onwards",
+    startingPrice: "₹1.6 Cr Onwards",
     amenities: [
       "Swimming Pool",
 "Gymnasium",
@@ -2032,63 +2032,33 @@ export const properties: Property[] = [
 ],
     configurations: [
       {
-        bhk: "2 BHK",
-        options: [
-          {
-            size: "1297 sq ft",
-            price: "₹1.30 - 1.35 Cr",
-            floorPlan : "/floorplans/greenopolis-1297.png"
-          },
-        ]
-      },
-      {
-        bhk: "2 BHK + Servant Room",
-        options: [
-          {
-            size: "1660 sq ft",
-            price: "₹1.65 - 1.70 Cr",
-            floorPlan : "/floorplans/greenopolis-1660.png"
-          },
-        ]
-      },
-      {
         bhk: "3 BHK + Servant Room",
         options: [
           {
+            size: "1910 sq ft",
+            price: "₹1.60 - 1.65 Cr",
+            floorPlan : "/floorplans/greenopolis-1910.png"
+          },
+          {
             size: "1957 sq ft",
-            price: "₹1.70 - 1.75 Cr",
+            price: "₹1.65 - 1.70 Cr",
             floorPlan : "/floorplans/greenopolis-1957.png"
           },
-          {
-            size: "2036 sq ft",
-            price: "₹1.80 - 1.85 Cr",
-            floorPlan : "/floorplans/greenopolis-2036.png"
-          },
         ]
       },
-      {
-        bhk: "4 BHK + Servant Room",
-        options: [
-          {
-            size: "2750 sq ft",
-            price: "₹2.00 - 2.05 Cr",
-            floorPlan : "/floorplans/greenopolis-2750.png"
-          },
-        ]
-      },
-    ],
+          ],
     highlights: [
   {
     label: "Total Towers",
-    value: "28 Towers",
+    value: "7 Towers",
   },
   {
     label: "Total Units",
-    value: "2300+ Units",
+    value: "500+ Units",
   },
   {
     label: "Land Bank",
-    value: "37.21 Acres",
+    value: "47.21 Acres",
   },
   {
     label: "Possession",
